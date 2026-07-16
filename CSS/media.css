@@ -1,0 +1,90 @@
+@media only screen and (max-width:575px) {
+    .header-mid{
+        gap: 15px;
+        padding: 15px 10px;
+    }
+    .header-mid figure img{
+        height: 50px;
+        width: 50px ;
+        box-shadow: 0px 0px 10px 0px #e8e6e6;
+        border-radius: 50%;
+        padding: 2px;
+    }
+      .menu ul {
+        gap: 5px;
+      }
+    .menu ul li{
+        flex-basis: 30%;
+        align-items: center;
+        margin-bottom: 15px;
+    }
+    .menu ul li a{
+        color: white;
+        font-size: 12px;
+    }
+    .locationsmid {
+        flex-direction: column;
+        padding: 2px;
+    }
+
+    .venue {
+        padding: 10px;
+    }
+
+    .venueMid {
+        flex-direction: column;
+        padding: 10px;
+        gap: 20px;
+        border-radius: 8px;
+        box-shadow: 0px 0px 5px 0px #ccc;
+    }
+
+    .venueRight h1 {
+        padding: 25px;
+
+        padding: 10px 0px;
+    }
+
+    .venueRight p {
+        font-size: 15px;
+    }
+
+    .portimg {
+        flex-direction: column;
+    }
+
+    .contact {
+        padding: 10px;
+    }
+
+    .container,
+    .footer-container {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .contact-form,
+    .contact-info {
+        width: 100%;
+    }
+
+    .footer-container ul {
+        margin: 20px 0;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+    .sec3mid{
+        flex-direction: column;
+        height: 100%;
+    }
+    .rightside{
+        flex-direction: column;
+    }
+    .rightside figure img{
+        width: 250px;
+    }
+    .aboutmid{
+        flex-direction: column;
+        padding: 0px 10px;
+    }
+}
