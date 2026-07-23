@@ -32,6 +32,8 @@ header {
     padding: 15px;
     box-shadow:  0px 0px 15px 5px #707070;
     box-shadow: inset 0px 0px 10px 0px #3e3e3e;
+     position: sticky;
+        top: 0;
 } 
 .menu ul {
     display: flex;
@@ -105,6 +107,11 @@ header {
 /* Section-3 Start */
 .section3 {
     width: 100%;
+    margin-top: -150px;
+}
+.section3  h1 {
+    padding-bottom: 30px;
+    padding-left: 10px;
 }
 .aboutUs2{
     max-width: 1170px;
@@ -560,3 +567,20 @@ footer{
     color:#fff;
 }
 
+
+@media only screen and (max-width: 991px) {
+    .menu ul li a{
+        font-size: 16px;
+        padding: 6px 12px;
+    }
+    .header-mid  figure img{
+    border-radius: 50%;
+    height: 70px;
+    width: 70px;
+    padding: 10px;
+    box-shadow:  0px 0px 10px 5px #707070;
+    box-shadow: inset 0px 0px 8px 0px #3e3e3e;
+     position: sticky;
+        top: 0px;
+    } 
+}
