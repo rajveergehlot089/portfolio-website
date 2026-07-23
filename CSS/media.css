@@ -10,8 +10,6 @@
         border-radius: 50%;
         padding: 2px;
         margin-left: 10px;
-        position: sticky;
-        top: 0;
     }
     .menu ul {
         gap: 5px;
@@ -90,4 +88,5 @@
         flex-direction: column;
         padding: 0px 10px;
     }
+    
 }

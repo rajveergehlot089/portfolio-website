@@ -583,4 +583,7 @@ footer{
      position: sticky;
         top: 0px;
     } 
+    .section3 {
+        margin-top: 0px;
+    }
 }
